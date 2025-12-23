@@ -1,0 +1,11 @@
+{
+	"name": "@mgsmith04/twave",
+	"description": "A simple audio visualizer",
+	"author": {
+		"name": "MgSmith04",
+		"url": "https://github.com/MgSmith04",
+		"avatarUrl": ""
+	},
+	"main": "./src/index.ts",
+	"type": "module"
+}

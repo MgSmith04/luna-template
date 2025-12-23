@@ -11,7 +11,7 @@ export const Settings = () => {
 	}, []);
 	return (
 		<LunaSettings>
-			<LunaSwitchSetting title="Example Switch" checked={checked} desc="This is an example switch" onChange={onChange} />
+			<LunaSwitchSetting title="Enable visualizer" checked={checked} desc="turns on a moveable popup with the visualizer" onChange={onChange} />
 		</LunaSettings>
 	);
 };

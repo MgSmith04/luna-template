@@ -1,10 +1,10 @@
 {
-	"name": "@luna/example",
-	"description": "A blank canvas",
+	"name": "@mgsmith04/example",
+	"description": "example template",
 	"author": {
-		"name": "Inrixia",
-		"url": "https://github.com/Inrixia",
-		"avatarUrl": "https://2.gravatar.com/avatar/eeaffef9eb9b436dccc58c6c44c9fe8c3528e83e3bf64e1c736a68dbe8c097d3"
+		"name": "MgSmith04",
+		"url": "https://github.com/MgSmith04",
+		"avatarUrl": ""
 	},
 	"main": "./src/index.ts",
 	"type": "module"

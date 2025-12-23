@@ -1,5 +1,11 @@
 # Luna Plugins
 
+I've left the readme from the template below in case I need to reference it later.
+I'm going to attempt to make an audio visualizer but it might not be good because I'm not a good developer and I don't have much experience with typeScript and react and whatnot. 
+but that's the joy of learning or something.
+
+
+
 This is a template & example of how to develop **[Tidal Luna](https://github.com/Inrixia/TidaLuna)** plugins.
 
 ## Getting Started
