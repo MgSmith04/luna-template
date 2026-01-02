@@ -1,0 +1,11 @@
+{
+	"name": "qol-hotkeys",
+	"description": "a small set of hotkeys based on spotify's desktop hotkeys",
+	"author": {
+		"name": "MgSmith04",
+		"url": "https://github.com/MgSmith04",
+		"avatarUrl": ""
+	},
+	"main": "./src/index.ts",
+	"type": "module"
+}
