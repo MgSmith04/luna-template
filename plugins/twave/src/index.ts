@@ -21,3 +21,11 @@ MediaItem.onMediaTransition(unloads, async (mediaItem) => {
     const title = await mediaItem.title();
     trace.msg.log(`Media item transitioned: ${title}`);
 });
+
+// my turn?
+/* probable steps for the process
+* an array in memory with different "intensity" values in each space
+* array gets updated frequently with new value from audio stream
+* the info from this array is displayed somehow
+* 
+*/
